@@ -1,3 +1,3 @@
 Welcome to the KaurRamneetPBGG8900 wiki!
 
-# [1. Assignment 1: Run BLAST and DIAMOND programs.](url)
+# [1. Assignment 1: Run BLAST and DIAMOND programs.](https://github.com/ramneetkaur1712015/KaurRamneetPBGG8900/wiki/BLAST-and-DIAMOND-codes-and-results)
