@@ -47,3 +47,5 @@ blastp -query "$QUERY" -db "$DB" \
 <img width="708" height="385" alt="Screenshot 2026-02-12 235604" src="https://github.com/user-attachments/assets/d5eabd50-457a-4874-80b3-5af79a9eefac" />
 
 # 5. Key difference between BLAST and DIAMOND:
+(a) BLAST gave the top hits for each protein sequence along with the list of all other hits whereas DIAMOND program just listed all the hits that it could get.
+(b) The major difference between these program was the running time, CPU efficiency and memory used. Diamond was able to complete the same job a lot faster and with more CPU efficiency compared to BLAST program but used more memory.
